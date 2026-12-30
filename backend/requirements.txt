@@ -1,3 +1,4 @@
+
 fastapi
 uvicorn[standard]
 pydantic
@@ -9,3 +10,11 @@ alembic
 python-jose[cryptography]
 email-validator
 python-multipart
+
+# RAG and AI dependencies
+groq
+sentence-transformers
+chromadb
+pymupdf
+langchain
+langchain-community

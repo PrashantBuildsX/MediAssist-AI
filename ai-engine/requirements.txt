@@ -10,3 +10,4 @@ pandas
 tiktoken
 groq
 python-dotenv
+tavily-python

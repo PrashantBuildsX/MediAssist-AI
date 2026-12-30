@@ -47,8 +47,8 @@ class AskRequest(BaseModel):
 class SourceResponse(BaseModel):
     reference: int
     source: str
-    page: int | None
-    distance: float
+    page: int | None = None
+    distance: float | None = None
 
 
 class AskResponse(BaseModel):
