@@ -53,3 +53,5 @@ Thumbs.db
 *.pem
 *.key
 secrets/
+
+data/*.pdf
